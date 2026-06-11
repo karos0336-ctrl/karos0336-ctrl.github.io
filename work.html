@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work — Ricards Kizlo</title>
+  <meta name="description" content="Logo animations, brand teasers and short-form content by motion designer Ricards Kizlo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111213'/%3E%3Cpath d='M9 24V8h2.8v7.2L18.4 8h3.4l-6.6 7.4L22.2 24h-3.4l-5.4-6.8-1.6 1.8v5z' fill='%23fff'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <div class="nav-wrap">
+    <nav class="nav">
+      <a href="index.html" class="brand" aria-label="Ricards Kizlo — home">
+        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="32" height="32" rx="9" fill="#111213"/>
+          <path d="M8.5 23.5 13 8.5h2.6l-4.5 15z" fill="#fff" opacity=".55"/>
+          <path d="M13.5 23.5 18 8.5h2.6l-4.5 15z" fill="#fff" opacity=".8"/>
+          <path d="M18.5 23.5 23 8.5h2.6l-4.5 15z" fill="#fff"/>
+        </svg>
+        Ricards Kizlo
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="work.html" class="active">Work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- ============ HEAD ============ -->
+  <header class="work-head container">
+    <span class="mono-label reveal">Portfolio</span>
+    <h1 class="reveal">Work in <span class="serif">motion</span></h1>
+    <p class="lede reveal">Hover to preview, click to watch. Logo animations, brand teasers and short-form edits — every piece built to earn its seconds.</p>
+  </header>
+
+  <!-- ============ FILTERS + GRID ============ -->
+  <section class="container">
+    <div class="filters reveal">
+      <button class="filter-chip active" data-filter="all">All</button>
+      <button class="filter-chip" data-filter="logo">Logo Animation</button>
+      <button class="filter-chip" data-filter="brand">Brand Teasers</button>
+      <button class="filter-chip" data-filter="short">Short-Form</button>
+    </div>
+    <div class="work-grid" data-work-grid></div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container footer-grid">
+      <a href="index.html" class="brand">
+        <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="32" height="32" rx="9" fill="#111213"/>
+          <path d="M8.5 23.5 13 8.5h2.6l-4.5 15z" fill="#fff" opacity=".55"/>
+          <path d="M13.5 23.5 18 8.5h2.6l-4.5 15z" fill="#fff" opacity=".8"/>
+          <path d="M18.5 23.5 23 8.5h2.6l-4.5 15z" fill="#fff"/>
+        </svg>
+        Ricards Kizlo
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <span class="footer-note">© 2026 — Motion in every frame</span>
+    </div>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" role="dialog" aria-modal="true">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" aria-label="Close">✕</button>
+      <video controls playsinline></video>
+      <div class="lightbox-bar">
+        <span class="name"></span>
+        <span class="tag"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
